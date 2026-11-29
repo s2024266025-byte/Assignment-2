@@ -1,7 +1,7 @@
 ## Assignment 02 
 
-# Name : Abubakar Orakzai 
-# SID : S2024266007
+# Name : Atta ur Rehman
+# SID : S2024266025
 # Section V3
 # Submitted To : Sir Muhammad Shahbaz Ali 
 
